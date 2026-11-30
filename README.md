@@ -86,7 +86,7 @@ Wire a circuit on a canvas, flip its inputs, and export an Arduino or ESP32 sket
 ## GitHub activity
 
 <!-- stats:start -->
-**333** contributions in the past year · **16** public repositories · **3** stars across original public repositories · **40** followers
+**389** contributions in the past year · **16** public repositories · **3** stars across original public repositories · **39** followers
 
-<sub>Updated November 23, 2026 · Refreshes weekly</sub>
+<sub>Updated November 30, 2026 · Refreshes weekly</sub>
 <!-- stats:end -->
