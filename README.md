@@ -63,18 +63,18 @@ Breadth-first search takes the fewest steps. Uniform-cost search keeps track of 
 
 ## Meet the robot
 
-The robot in the banner is a concept my team is building for **Computer Architecture**. We want it to turn toward you and wave. Two servos aim the head and two more move the paddles. A 2.42-inch OLED gives it a smile.
+How do you get a robot to say hello without a word? For our **Computer Architecture** project, my team designed a four-wheel robot with a tilting head, two vented arms and a 2.42-inch OLED face. In this 3D preview, it rolls up, turns toward you and smiles as it waves.
 
 <p>
   <a href="https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/zoghby-ctrl/zoghby-ctrl/main/assets/mobile-robot.webp">
-      <img src="assets/mobile-robot.png" alt="Concept model of our four-wheel robot with an ivory shell, OLED smile, camera, and two short gesture paddles. Open the 3D model.">
+      <img src="assets/mobile-robot.png" alt="A blue and white four-wheel robot smiles on its OLED screen and waves against a Martian sunset. Open the 3D model.">
     </picture>
   </a>
 </p>
 
-**[Rotate in 3D](https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl)** · [Download animated GLB](https://github.com/zoghby-ctrl/zoghby-ctrl/raw/refs/heads/main/assets/mobile-robot.glb)
+**[Rotate the waving pose](https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl)** · [Animated GLB](https://github.com/zoghby-ctrl/zoghby-ctrl/raw/refs/heads/main/assets/mobile-robot.glb)
 
 ## Research and tools
 
