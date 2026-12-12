@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 206" width="900" height="206" role="img" aria-labelledby="name desc">
+  <title id="name">Which way home?</title>
+  <desc id="desc">From the lower left, reach the flag on the lower right with four units. The center tile costs seven. Each top tile and the flag cost one.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1=".9" y2="0">
+      <stop stop-color="#18304a"/><stop offset=".53" stop-color="#101e32"/><stop offset="1" stop-color="#091627"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#fd8c58" stop-opacity=".45"/><stop offset="1" stop-color="#dd6852" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#97cde7" opacity=".17"/>
+    </pattern>
+    <g id="plain">
+      <rect x="-39" y="-29" width="78" height="65" rx="12" fill="#304867"/>
+      <rect x="-39" y="-33" width="78" height="64" rx="12" fill="#1c344d" stroke="#7795ac" stroke-width="1.5"/>
+      <text y="11">1</text>
+    </g>
+    <style>
+      text {font-family: "Segoe UI", Helvetica, Arial, sans-serif; fill:#fff0d6}
+      @media (prefers-reduced-motion: no-preference) {
+        .trail {animation: follow 3.2s linear infinite}
+        .eyes {transform-origin: 0 0; animation: blink 5s infinite}
+      }
+      @keyframes follow {to {stroke-dashoffset:-80}}
+      @keyframes blink {0%,58%,62%,100% {transform:scaleY(1)} 60% {transform:scaleY(.15)}}
+    </style>
+  </defs>
+
+  <rect width="900" height="206" rx="14" fill="url(#sky)"/>
+  <rect x="415" y="1" width="485" height="204" rx="14" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#ridge)" stroke-width="1.4">
+    <path d="M0 143Q42 171 79 165T158 175T248 186T315 165T425 181T590 169"/>
+    <path d="M0 153Q41 179 82 174T159 183T248 196T325 172T431 188T595 178"/>
+    <path d="M0 163Q38 187 85 182T162 192T249 205T330 180T437 195T600 187"/>
+    <path d="M0 173Q42 195 88 190T164 201L177 206M295 206Q351 175 399 193T522 206"/>
+    <path d="M0 183Q39 205 91 198T154 206M320 206Q358 189 399 202L410 206"/>
+  </g>
+
+  <g transform="translate(46 37)" fill="#86f1cc">
+    <rect width="47" height="22" rx="4" fill="none" stroke="#86f1cc" stroke-width="2.5"/>
+    <path d="M50 6h3v10h-3zM5 5h7v12H5zm10 0h7v12h-7zm10 0h7v12h-7zm10 0h7v12h-7z"/>
+    <text x="67" y="19" style="fill:#86f1cc;font-family:Consolas,monospace" font-weight="bold" letter-spacing="2.3" font-size="22">4 UNITS LEFT</text>
+  </g>
+  <text x="43" y="112" font-weight="bold" font-size="44" letter-spacing="-1.7">Which way home?</text>
+  <text x="45" y="149" font-size="22" style="fill:#d4e2ed">Pay the cost on each tile you enter.</text>
+
+  <g fill="none" stroke-linejoin="round" stroke-width="4">
+    <path d="M525 154V52H806V154M525 154H806" stroke="#456381"/>
+    <path class="trail" d="M525 154V52H806V154M525 154H806" stroke="#acd3ee" stroke-linecap="round" stroke-dasharray="4 16"/>
+  </g>
+  <g text-anchor="middle" font-size="36" font-weight="bold">
+    <use href="#plain" x="525" y="52"/><use href="#plain" x="666" y="52"/><use href="#plain" x="806" y="52"/>
+    <g transform="translate(666 154)">
+      <rect x="-39" y="-29" width="78" height="65" rx="12" fill="#983e30"/>
+      <rect x="-39" y="-33" width="78" height="64" rx="12" fill="#ff975d" stroke="#ffca92" stroke-width="1.5"/>
+      <text y="11" style="fill:#381b1d">7</text>
+    </g>
+    <g transform="translate(806 154)">
+      <rect x="-39" y="-29" width="78" height="65" rx="12" fill="#367a70"/>
+      <rect x="-39" y="-33" width="78" height="64" rx="12" fill="#85edcb" stroke="#c1ffe0" stroke-width="1.5"/>
+      <text x="15" y="11" style="fill:#0a3235">1</text>
+      <path d="M-22 14V-16" stroke="#0a3235" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M-22-16L-2-8L-22 1Z" fill="#0a3235"/>
+    </g>
+  </g>
+  <g transform="translate(525 154)">
+    <rect x="-40" y="-27" width="80" height="60" rx="13" fill="#b79779"/>
+    <rect x="-40" y="-33" width="80" height="60" rx="13" fill="#fff0d6"/>
+    <circle cy="-25" r="4.3" fill="#18304a"/><circle cy="-25" r="2.2" fill="#458a9a"/>
+    <rect x="-31" y="-17" width="62" height="37" rx="7" fill="#071a28"/>
+    <g fill="#86f1cc" class="eyes">
+      <rect x="-20" y="-8" width="8" height="12" rx="4"/><rect x="12" y="-8" width="8" height="12" rx="4"/>
+    </g>
+    <path d="M-8 6Q0 14 8 6" fill="none" stroke="#86f1cc" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>
