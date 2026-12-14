@@ -1,12 +1,12 @@
 <p>
-  <a href="#meet-the-robot">
+  <a href="#user-content-meet-the-robot">
     <img src="assets/ahmed-on-mars.webp" width="100%" alt="Ahmed Abdelghafar Mohamed. Meet the white, orange and black robot waving from a ridge on Mars.">
   </a>
 </p>
 
 I study computer science at **Egyptian Chinese University**. I’ve used A* to plan a walk across Mars and to chase a player through an arcade maze. In both projects, the fun part was deciding **what a step should cost**.
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-el-zoghby-8320ab278) · [Email](mailto:zoghby2007@gmail.com) · [Meet the robot](#meet-the-robot) · [Repositories](https://github.com/zoghby-ctrl?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/ahmed-el-zoghby-8320ab278) · [Email](mailto:zoghby2007@gmail.com) · [Meet the robot](#user-content-meet-the-robot) · [Repositories](https://github.com/zoghby-ctrl?tab=repositories)
 
 ## Marswalk
 
