@@ -1,6 +1,6 @@
 <p>
   <a href="#meet-the-robot">
-    <img src="assets/ahmed-on-mars.webp" width="100%" alt="Ahmed Abdelghafar Mohamed. Meet the robot waving from a ridge on Mars.">
+    <img src="assets/ahmed-on-mars.webp" width="100%" alt="Ahmed Abdelghafar Mohamed. Meet the white, orange and black robot waving from a ridge on Mars.">
   </a>
 </p>
 
@@ -63,18 +63,18 @@ Breadth-first search takes the fewest steps. Uniform-cost search keeps track of 
 
 ## Meet the robot
 
-How do you get a robot to say hello without a word? For our **Computer Architecture** project, my team designed a four-wheel robot with a tilting head, two vented arms and a 2.42-inch OLED face. In this 3D preview, it rolls up, turns toward you and smiles as it waves.
+How do you get a robot to say hello without a word? For our **Computer Architecture** project, my team designed a four-wheel robot with a tilting head, two vented arms and a 2.42-inch OLED face. We chose a white shell, black frame and bright orange grille and side rails. Watch it roll up, turn toward you and wave in this 3D preview.
 
 <p>
-  <a href="https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl">
+  <a href="https://github.com/zoghby-ctrl/zoghby-ctrl/raw/refs/heads/main/assets/mobile-robot.glb">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/zoghby-ctrl/zoghby-ctrl/main/assets/mobile-robot.webp">
-      <img src="assets/mobile-robot.png" alt="A blue and white four-wheel robot smiles on its OLED screen and waves against a Martian sunset. Open the 3D model.">
+      <img src="assets/mobile-robot.png" alt="A white robot with a black faceplate, orange grille and orange side rails smiles and waves at sunset on Mars. Download the animated color model.">
     </picture>
   </a>
 </p>
 
-**[Rotate the waving pose](https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl)** · [Animated GLB](https://github.com/zoghby-ctrl/zoghby-ctrl/raw/refs/heads/main/assets/mobile-robot.glb)
+**[Download the animated color model (GLB)](https://github.com/zoghby-ctrl/zoghby-ctrl/raw/refs/heads/main/assets/mobile-robot.glb)** · [Rotate the unpainted model (STL)](https://github.com/zoghby-ctrl/zoghby-ctrl/blob/main/assets/mobile-robot.stl)
 
 ## Research and tools
 
